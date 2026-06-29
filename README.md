@@ -9,8 +9,7 @@
 
 
 Possuo formação em Análise e Desenvolvimento de Sistemas e experiência com atendimento
-ao cliente, análise de dados, apoio a projetos de inovação e suporte operacional. Atualmente,
-estou em formação na área de Cloud Computing, realizando cursos e práticas em AWS com
+ao cliente, análise de dados, apoio a projetos de inovação e suporte operacional. Atualmente estou me especializando na área de Cloud Computing, realizando cursos e práticas em AWS com
 foco em infraestrutura, monitoramento e segurança em nuvem.
 
 Busco oportunidades para atuar como **Cloud Support Analyst Jr**, contribuindo com soluções eficientes, aprendizado contínuo e boas práticas de infraestrutura.
@@ -60,22 +59,16 @@ Busco oportunidades para atuar como **Cloud Support Analyst Jr**, contribuindo c
 
 ## 🚀 Projetos em Destaque
 
-### 🔹 Arquitetura Resiliente na AWS
-- Provisionamento de EC2 em arquitetura Multi-AZ;
-- Configuração de Application Load Balancer (ALB);
-- Health Checks e automação com User Data;
-- Troubleshooting de conectividade e redes.
-
-### 🔹 Static Website na AWS
-- Hospedagem utilizando Amazon S3 + CloudFront;
-- Bucket privado com Origin Access Control (OAC);
-- CDN e práticas de alta disponibilidade.
-
-### 🔹 Integração EC2 + S3 com AWS CLI
+### 🔹 Integração EC2 + S3 com AWS CLI  ➡️ [Ver projeto](https://github.com/estefani-monteiro/aws-ec2-s3-access-control-lab)
 - Gerenciamento de buckets S3;
 - Configuração de permissões IAM;
 - Testes de acesso via AWS CLI;
 - Resolução de erros de autorização (*AccessDenied*).
+
+### 🔹 Static Website na AWS  ➡️ [Ver projeto](https://github.com/estefani-monteiro/aws-static-website-high-availability)
+- Hospedagem utilizando Amazon S3 + CloudFront;
+- Bucket privado com Origin Access Control (OAC);
+- CDN e práticas de alta disponibilidade.
 
 ---
 
@@ -83,7 +76,6 @@ Busco oportunidades para atuar como **Cloud Support Analyst Jr**, contribuindo c
 
 <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=estefani-monteiro&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=estefani-monteiro&layout=compact&theme=tokyonight&hide_border=true"/>
 </div>
 
 ---
